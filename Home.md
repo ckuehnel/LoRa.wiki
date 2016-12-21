@@ -16,7 +16,8 @@ The [radino32 SX1272](http://wiki.in-circuit.de/index.php5?title=radino32_SX1272
 
 This time the radino32 SX1272 is not LoRaWAN compatible yet. Therefore, communication between nodes is possible now.
 
-The file for the temperature sensor equipped LoRa node is  xxx. You have to install the [radino library](http://wiki.in-circuit.de/index.php5?title=radino_Library) from the website of the manufacturer In-Circuit.
+The file for the temperature sensor equipped LoRa node is [LoRaNode.ino](https://github.com/ckuehnel/LoRa/blob/master/LoRaNode.ino). You have to install the [radino library](http://wiki.in-circuit.de/index.php5?title=radino_Library) from the website of the manufacturer In-Circuit. Look for the modifications at 
+ 
 
 ## LoRa Node w/ LoPy
 
