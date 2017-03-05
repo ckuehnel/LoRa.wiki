@@ -26,4 +26,4 @@ LoPy is the only MicroPython enabled micro controller on the market today, which
 In LoRa mode Lopy can serve as LoRa node for peer-to-peer communication with radino32 SX1272. The file for this kind of application is xxx.
 
 In LoRaWAN mode LoPy can serves as LoRaWAN node and as a LoRaWAN Gateway. 
-For LoRaWAN node there is a sample program in [Pycom repo] (https://github.com/ckuehnel/pycom/blob/master/LoRa_ABP_template.py)
+For LoRaWAN node there is a sample program in [Pycom repo] (https://github.com/ckuehnel/pycom/blob/master/LoRa_ABP_template.py).
