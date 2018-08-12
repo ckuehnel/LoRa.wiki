@@ -27,3 +27,9 @@ In LoRa mode Lopy can serve as LoRa node for peer-to-peer communication with rad
 
 In LoRaWAN mode LoPy can serves as LoRaWAN node and as a LoRaWAN Gateway. 
 For LoRaWAN node there is a sample program in [Pycom repo] (https://github.com/ckuehnel/pycom/blob/master/LoRa_ABP_template.py).
+
+## LoRaWAN Node w/ HeiTec Wifi Lora32
+There is a separate folder for this device
+
+## LoRaWAN Node w/ LoRaGo MOTE
+There is a separate folder for this device
